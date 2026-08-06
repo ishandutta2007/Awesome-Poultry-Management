@@ -1,2 +1,109 @@
 # Awesome-Poultry-Management
 
+# Top Poultry Management Tools Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on Flock Management, Broiler & Layer Performance, Hatchery Tracking, Egg Production, Health Monitoring & Farm Operations*  
+**Last updated: August 2026**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Poultry Management**. These tools help commercial poultry producers, integrators, and farm managers track flocks, monitor growth and feed conversion, manage hatcheries, record egg production, oversee health/vaccination, and optimize overall farm performance.
+
+**Examples** include PoultryCare, Porphyrio, Evonik PoultryStar, FlockBase, FarmWizard, BigFarmNet, MTech Systems, TARGAN, Flock Performance Manager, and Eggbase (the category leaders).
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted flock tracking, poultry farm management, hatchery tools, and related automation — ideal for small-to-medium farms, researchers, and developers seeking customizable or privacy-focused alternatives. (Note: large commercial poultry platforms have relatively few direct open-source equivalents.)
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saas-products)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[PoultryCare](https://www.poultrycare.com/)**  
+  Digital poultry management platform offering flock tracking, performance analytics, health monitoring, and operational tools for commercial poultry farms.
+
+- **[Porphyrio](https://www.porphyrio.com/)**  
+  Advanced poultry performance and management software focused on data-driven insights for broiler and layer operations, including predictive analytics.
+
+- **[Evonik PoultryStar](https://animal-nutrition.evonik.com/)**  
+  Specialty nutritional and management solutions combined with digital tools supporting gut health, performance monitoring, and poultry production optimization.
+
+- **[FlockBase](https://www.flockbase.com/)**  
+  Cloud-based flock management system designed for tracking poultry performance, health records, and farm-level data.
+
+- **[FarmWizard](https://www.farmwizard.com/)**  
+  Farm management software with strong livestock and poultry modules covering records, compliance, and operational planning.
+
+- **[BigFarmNet](https://www.bigfarmnet.com/)**  
+  Integrated farm management platform (Big Dutchman ecosystem) supporting multi-farm control, real-time data analysis, and broiler/layer house management.
+
+- **[MTech Systems](https://www.mtech-systems.com/)**  
+  Comprehensive poultry production management software used by integrators and large producers for live production, planning, and performance tracking.
+
+- **[TARGAN](https://www.targan.com/)**  
+  Poultry technology and management solutions focused on automation, processing, and production efficiency tools.
+
+- **[Flock Performance Manager](https://www.flockperformance.com/)**  
+  Specialized tools for monitoring and analyzing flock performance metrics across poultry operations.
+
+- **[Eggbase](https://www.eggbase.com/)**  
+  Software focused on egg production tracking, quality management, and related poultry business operations.
+
+## Open-Source GitHub Projects
+
+- **[farmOS](https://github.com/farmOS/farmOS)**  
+  Leading open-source web-based farm record-keeping and management system. Highly flexible for livestock and poultry operations, with asset tracking, logs, planning, and sensor integration.
+
+- **[Chicken Tracker](https://github.com/colaborat0r/chicken_tracker)**  
+  Offline-first flock tracker for homesteaders and small farms. Tracks individual birds, egg production, expenses, sales, and basic farm operations entirely on-device.
+
+- **[Poultry Management Suite](https://github.com/sparrowkkz/poultry-management-suite)**  
+  Python/Tkinter desktop application with 17 tools covering weight/uniformity, FCR, egg production, vaccinations, health, incubation, inventory, finances, and sustainability logging.
+
+- **[TelelBirds](https://github.com/kngeno/telelbirds)**  
+  Open-source web-based poultry farm management system (Django) supporting hatchery management, batch/chick tracking, immunization schedules, breed records, and production monitoring.
+
+- **[Minija](https://github.com/sehmaluva/minija)**  
+  Advanced poultry management platform (Python + TypeScript) for batch management, production tracking, health, finance, orders, and organizational multi-user access.
+
+- **[Poultry (Flutter apps & student projects)](https://github.com/ngbede/poultry)**  
+  Mobile-focused poultry farm management applications for daily activities, bird tracking, and basic farm operations.
+
+- **[CluckControl / coop automation projects](https://github.com/kenshinjonin/CluckControlConnect)**  
+  Open-source chicken coop automation systems with sunrise/sunset door control, MQTT/Home Assistant integration, monitoring, and safety features.
+
+- **[Jeecg Poultry ERP modules & industry solutions](https://github.com/weiwangda2014/jeecg-module-poultry)**  
+  Open-source full-chain poultry ERP solutions (built on JeecgBoot) covering production, sales, procurement, inventory, and multi-farm/company+farmer models used in commercial settings.
+
+### Additional Strong Open-Source Options
+
+- **General farm management systems** (farmOS, Ekylibre) that can be configured for poultry flocks, houses, and production cycles.
+- **Disease detection and computer-vision projects** (e.g., FlockGuard-style AI tools) for early health monitoring.
+- **Ration formulation and feed calculation tools** available as open-source web or desktop applications.
+- **Home Assistant / ESPHome poultry automation** for environmental monitoring, lighting, and door control.
+- Many academic, student, and regional open-source poultry record-keeping and ERP projects.
+
+**Frameworks for building custom systems**: Start with **farmOS** as the core record-keeping and planning engine, add specialized modules or custom entities for flocks/batches/houses, integrate offline trackers like **Chicken Tracker** for field use, layer performance calculators (FCR, uniformity), and optionally connect IoT sensors or coop automation for environmental data.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Poultry management involves animal health, biosecurity, food safety, and regulatory compliance. Open-source tools should be validated for accuracy and suitability before use in commercial production. Always follow local veterinary and agricultural regulations.
+- Large commercial platforms typically offer deeper integration with hatcheries, processing plants, genetics providers, and enterprise reporting that pure open-source projects may require significant customization to match.
+
+---
+
+**Made for poultry farmers, integrators, farm managers, veterinarians, and agtech developers.**  
+Let's make poultry management more transparent, adaptable, and open.

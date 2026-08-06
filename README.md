@@ -37,29 +37,31 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Open-Source GitHub Projects
 
-- **[farmOS](https://github.com/farmOS/farmOS)**  
-  Leading open-source web-based farm record-keeping and management system. Highly flexible for livestock and poultry operations, with asset tracking, logs, planning, and sensor integration.
+- **[farmOS](https://github.com/farmOS/farmOS)** [![Stars](https://img.shields.io/github/stars/farmOS/farmOS?style=social&color=white)](https://github.com/farmOS/farmOS/stargazers)  
+  Leading open-source web-based farm record-keeping and management system. Highly flexible for livestock and poultry operations.
 
-- **[Chicken Tracker](https://github.com/colaborat0r/chicken_tracker)**  
-  Offline-first flock tracker for homesteaders and small farms. Tracks individual birds, egg production, expenses, sales, and basic farm operations entirely on-device.
+- **[Chicken Tracker](https://github.com/colaborat0r/chicken_tracker)** [![Stars](https://img.shields.io/github/stars/colaborat0r/chicken_tracker?style=social&color=white)](https://github.com/colaborat0r/chicken_tracker/stargazers)  
+  Offline-first flock tracker for homesteaders and small farms. Tracks individual birds, egg production, expenses, sales.
 
-- **[Poultry Management Suite](https://github.com/sparrowkkz/poultry-management-suite)**  
-  Python/Tkinter desktop application with 17 tools covering weight/uniformity, FCR, egg production, vaccinations, health, incubation, inventory, finances, and sustainability logging.
+- **[CluckControlConnect](https://github.com/kenshinjonin/CluckControlConnect)** [![Stars](https://img.shields.io/github/stars/kenshinjonin/CluckControlConnect?style=social&color=white)](https://github.com/kenshinjonin/CluckControlConnect/stargazers)  
+  Open-source chicken coop automation systems with sunrise/sunset door control, MQTT/Home Assistant integration.
 
-- **[TelelBirds](https://github.com/kngeno/telelbirds)**  
-  Open-source web-based poultry farm management system (Django) supporting hatchery management, batch/chick tracking, immunization schedules, breed records, and production monitoring.
+- **[TelelBirds](https://github.com/kngeno/telelbirds)** [![Stars](https://img.shields.io/github/stars/kngeno/telelbirds?style=social&color=white)](https://github.com/kngeno/telelbirds/stargazers)  
+  Open-source web-based poultry farm management system (Django) supporting hatchery management, batch/chick tracking.
 
-- **[Minija](https://github.com/sehmaluva/minija)**  
-  Advanced poultry management platform (Python + TypeScript) for batch management, production tracking, health, finance, orders, and organizational multi-user access.
+- **[jeecg-module-poultry](https://github.com/weiwangda2014/jeecg-module-poultry)** [![Stars](https://img.shields.io/github/stars/weiwangda2014/jeecg-module-poultry?style=social&color=white)](https://github.com/weiwangda2014/jeecg-module-poultry/stargazers)  
+  Open-source full-chain poultry ERP solutions (built on JeecgBoot) covering production, sales, procurement, inventory.
 
-- **[Poultry (Flutter apps & student projects)](https://github.com/ngbede/poultry)**  
+- **[poultry-management-suite](https://github.com/sparrowkkz/poultry-management-suite)** [![Stars](https://img.shields.io/github/stars/sparrowkkz/poultry-management-suite?style=social&color=white)](https://github.com/sparrowkkz/poultry-management-suite/stargazers)  
+  Python/Tkinter desktop application with 17 tools covering weight/uniformity, FCR, egg production.
+
+- **[poultry](https://github.com/ngbede/poultry)** [![Stars](https://img.shields.io/github/stars/ngbede/poultry?style=social&color=white)](https://github.com/ngbede/poultry/stargazers)  
   Mobile-focused poultry farm management applications for daily activities, bird tracking, and basic farm operations.
 
-- **[CluckControl / coop automation projects](https://github.com/kenshinjonin/CluckControlConnect)**  
-  Open-source chicken coop automation systems with sunrise/sunset door control, MQTT/Home Assistant integration, monitoring, and safety features.
+- **[minija](https://github.com/sehmaluva/minija)** [![Stars](https://img.shields.io/github/stars/sehmaluva/minija?style=social&color=white)](https://github.com/sehmaluva/minija/stargazers)  
+  Advanced poultry management platform (Python + TypeScript) for batch management, production tracking, health.
 
-- **[Jeecg Poultry ERP modules & industry solutions](https://github.com/weiwangda2014/jeecg-module-poultry)**  
-  Open-source full-chain poultry ERP solutions (built on JeecgBoot) covering production, sales, procurement, inventory, and multi-farm/company+farmer models used in commercial settings.
+### Additional Strong Open-Source Options
 
 ### Additional Strong Open-Source Options
 

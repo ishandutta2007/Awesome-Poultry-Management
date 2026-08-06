@@ -100,3 +100,14 @@ Star the repo if you find it useful!
 
 **Made for poultry farmers, integrators, farm managers, veterinarians, and agtech developers.**  
 Let's make poultry management more transparent, adaptable, and open.
+
+## 📈 Star History
+<div align="center">
+<a href="https://www.star-history.com/?repos=ishandutta2007/Awesome-Poultry-Management&type=date&legend=bottom-right">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Poultry-Management&type=date&theme=dark&legend=bottom-right" />
+<source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Poultry-Management&type=date&legend=bottom-right" />
+<img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Poultry-Management&type=date&legend=bottom-right" />
+</picture>
+</a>
+</div>

@@ -2,7 +2,7 @@
 
 # Awesome-Poultry-Management
 
-## Top Poultry Management Tools Ecosystem
+## 🐔 Top Poultry Management Tools Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Flock Management, Broiler & Layer Performance, Hatchery Tracking, Egg Production, Health Monitoring & Farm Operations*  
@@ -16,13 +16,13 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
+## 📑 Table of Contents
 - [SaaS/Hosted Platforms](#saas-products)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## SaaS/Hosted Platforms
+## 💻 SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size |
 |---------|-------------|---------|-----------------|--------------|
@@ -37,7 +37,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Eggbase](https://www.eggbase.com/)** | Software focused on egg production tracking, quality management, and related poultry business operations. | Custom Pricing | N/A | >$1M Revenue |
 | **[Flock Performance Manager](https://www.flockperformance.com/)** | Specialized tools for monitoring and analyzing flock performance metrics across poultry operations. | Custom Pricing | N/A | <$1M Revenue |
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[farmOS](https://github.com/farmOS/farmOS)** [![Stars](https://img.shields.io/github/stars/farmOS/farmOS?style=social&color=white)](https://github.com/farmOS/farmOS/stargazers)  
   Leading open-source web-based farm record-keeping and management system. Highly flexible for livestock and poultry operations.
@@ -75,7 +75,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 **Frameworks for building custom systems**: Start with **farmOS** as the core record-keeping and planning engine, add specialized modules or custom entities for flocks/batches/houses, integrate offline trackers like **Chicken Tracker** for field use, layer performance calculators (FCR, uniformity), and optionally connect IoT sensors or coop automation for environmental data.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -84,7 +84,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Poultry management involves animal health, biosecurity, food safety, and regulatory compliance. Open-source tools should be validated for accuracy and suitability before use in commercial production. Always follow local veterinary and agricultural regulations.

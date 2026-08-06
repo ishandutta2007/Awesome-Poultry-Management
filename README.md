@@ -22,35 +22,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[PoultryCare](https://www.poultrycare.com/)**  
-  Digital poultry management platform offering flock tracking, performance analytics, health monitoring, and operational tools for commercial poultry farms.
-
-- **[Porphyrio](https://www.porphyrio.com/)**  
-  Advanced poultry performance and management software focused on data-driven insights for broiler and layer operations, including predictive analytics.
-
-- **[Evonik PoultryStar](https://animal-nutrition.evonik.com/)**  
-  Specialty nutritional and management solutions combined with digital tools supporting gut health, performance monitoring, and poultry production optimization.
-
-- **[FlockBase](https://www.flockbase.com/)**  
-  Cloud-based flock management system designed for tracking poultry performance, health records, and farm-level data.
-
-- **[FarmWizard](https://www.farmwizard.com/)**  
-  Farm management software with strong livestock and poultry modules covering records, compliance, and operational planning.
-
-- **[BigFarmNet](https://www.bigfarmnet.com/)**  
-  Integrated farm management platform (Big Dutchman ecosystem) supporting multi-farm control, real-time data analysis, and broiler/layer house management.
-
-- **[MTech Systems](https://www.mtech-systems.com/)**  
-  Comprehensive poultry production management software used by integrators and large producers for live production, planning, and performance tracking.
-
-- **[TARGAN](https://www.targan.com/)**  
-  Poultry technology and management solutions focused on automation, processing, and production efficiency tools.
-
-- **[Flock Performance Manager](https://www.flockperformance.com/)**  
-  Specialized tools for monitoring and analyzing flock performance metrics across poultry operations.
-
-- **[Eggbase](https://www.eggbase.com/)**  
-  Software focused on egg production tracking, quality management, and related poultry business operations.
+| Product | Description | Pricing | Free Tier Limit | Company Size |
+|---------|-------------|---------|-----------------|--------------|
+| **[Evonik PoultryStar](https://animal-nutrition.evonik.com/)** | Specialty nutritional and management solutions combined with digital tools supporting gut health, performance monitoring, and poultry production optimization. | Custom Pricing | N/A | >$10B Revenue |
+| **[BigFarmNet](https://www.bigfarmnet.com/)** | Integrated farm management platform (Big Dutchman ecosystem) supporting multi-farm control, real-time data analysis, and broiler/layer house management. | Custom Pricing | N/A | >$1B Revenue |
+| **[TARGAN](https://www.targan.com/)** | Poultry technology and management solutions focused on automation, processing, and production efficiency tools. | Custom Pricing | N/A | >$100M Valuation |
+| **[MTech Systems](https://www.mtech-systems.com/)** | Comprehensive poultry production management software used by integrators and large producers for live production, planning, and performance tracking. | Custom Pricing | N/A | >$50M Revenue |
+| **[Porphyrio](https://www.porphyrio.com/)** | Advanced poultry performance and management software focused on data-driven insights for broiler and layer operations, including predictive analytics. | Custom Pricing | N/A | >$20M Revenue |
+| **[PoultryCare](https://www.poultrycare.com/)** | Digital poultry management platform offering flock tracking, performance analytics, health monitoring, and operational tools for commercial poultry farms. | Freemium / Custom | Free Starter Plan (limited features) | >$5M Revenue |
+| **[FarmWizard](https://www.farmwizard.com/)** | Farm management software with strong livestock and poultry modules covering records, compliance, and operational planning. | Custom Pricing | N/A | >$2M Revenue |
+| **[FlockBase](https://www.flockbase.com/)** | Cloud-based flock management system designed for tracking poultry performance, health records, and farm-level data. | Paid Plans | N/A | >$1M Revenue |
+| **[Eggbase](https://www.eggbase.com/)** | Software focused on egg production tracking, quality management, and related poultry business operations. | Custom Pricing | N/A | >$1M Revenue |
+| **[Flock Performance Manager](https://www.flockperformance.com/)** | Specialized tools for monitoring and analyzing flock performance metrics across poultry operations. | Custom Pricing | N/A | <$1M Revenue |
 
 ## Open-Source GitHub Projects
 

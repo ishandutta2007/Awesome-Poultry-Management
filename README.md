@@ -1,6 +1,8 @@
 ![Awesome Poultry Management Banner](assets/banner.svg)
 
-# Awesome-Poultry-Management
+# Awesome Poultry Management Software & Tools 🐔
+
+> A comprehensive, curated list of the best poultry management software, apps, and open-source projects to optimize your farm, broiler, and layer operations.
 
 ## 🐔 Top Poultry Management Tools Ecosystem
 

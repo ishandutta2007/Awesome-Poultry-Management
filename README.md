@@ -1,3 +1,5 @@
+![Awesome Poultry Management Banner](assets/banner.svg)
+
 # Awesome-Poultry-Management
 
 ## Top Poultry Management Tools Ecosystem
